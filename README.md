@@ -34,17 +34,17 @@ springboot-webhook-solver/
 ### Direct Download Links
 
 **Latest JAR (v0.0.1-SNAPSHOT):**
-- [Download JAR](https://github.com/Sara-Kanetkar/bajaj_fin/raw/main/springboot-webhook-solver/target/springboot-webhook-solver-0.0.1-SNAPSHOT.jar)
+- [Download JAR](https://github.com/sara-kanetkar/bajaj_fin/raw/main/springboot-webhook-solver/target/springboot-webhook-solver-0.0.1-SNAPSHOT.jar)
 
 ### Alternative Download Method
 ```bash
 curl -L -o springboot-webhook-solver-0.0.1-SNAPSHOT.jar \
-https://github.com/Sara-Kanetkar/bajaj_fin/raw/main/springboot-webhook-solver/target/springboot-webhook-solver-0.0.1-SNAPSHOT.jar
+https://github.com/sara-kanetkar/bajaj_fin/raw/main/springboot-webhook-solver/target/springboot-webhook-solver-0.0.1-SNAPSHOT.jar
 ```
 
 ### Using wget
 ```bash
-wget https://github.com/Sara-Kanetkar/bajaj_fin/raw/main/springboot-webhook-solver/target/springboot-webhook-solver-0.0.1-SNAPSHOT.jar
+wget https://github.com/sara-kanetkar/bajaj_fin/raw/main/springboot-webhook-solver/target/springboot-webhook-solver-0.0.1-SNAPSHOT.jar
 ```
 
 ## Running the Application
@@ -60,7 +60,7 @@ java -jar springboot-webhook-solver-0.0.1-SNAPSHOT.jar
 
 ### Build from Source
 ```bash
-git clone https://github.com/Sara-Kanetkar/bajaj_fin.git
+git clone https://github.com/sara-kanetkar/bajaj_fin.git
 cd bajaj_fin/springboot-webhook-solver
 mvn clean package
 java -jar target/springboot-webhook-solver-0.0.1-SNAPSHOT.jar
@@ -91,4 +91,4 @@ This project is for educational/demonstration purposes.
 
 ---
 
-**Repository:** [https://github.com/Sara-Kanetkar/bajaj_fin](https://github.com/Sara-Kanetkar/bajaj_fin)
+**Repository:** [https://github.com/sara-kanetkar/bajaj_fin](https://github.com/sara-kanetkar/bajaj_fin)
